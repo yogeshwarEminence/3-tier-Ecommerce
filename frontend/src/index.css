@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --color-primary: #1d4ed8;
-  --color-primary-dark: #1e3a8a;
-  --color-primary-light: #dbeafe;
-  --color-accent: #f59e0b;
+  --color-primary: #ea580c;
+  --color-primary-dark: #9a3412;
+  --color-primary-light: #ffedd5;
+  --color-accent: #0d9488;
   --color-bg: #f7f7f5;
   --color-surface: #ffffff;
   --color-border: #e5e5e0;

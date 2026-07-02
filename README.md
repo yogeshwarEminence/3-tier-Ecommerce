@@ -1,9 +1,9 @@
-# Urbanstore — Production Environment
+# Urbanstore — Development Environment
 
 A production-ready e-commerce application built with a React frontend, a FastAPI backend,
 and a PostgreSQL database, following a clean 3-tier architecture.
 
-This is the **production** build: blue theme, production branding, stable release configuration.
+This is the **development** build: orange theme, development branding, active-development configuration.
 
 ## Architecture
 
